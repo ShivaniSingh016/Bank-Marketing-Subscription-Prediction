@@ -11,8 +11,8 @@ st.title("Bank Marketing Subscription Prediction")
 st.subheader("By Shivani Singh")
 
 # Load the pipeline (data cleaning, preprocessing) and model
-pre = joblib.load("bank_pipeline.joblib")
-model = joblib.load("bank_XGBoost_model.joblib")
+pre = joblib.load("Bank_pipeline.joblib")
+model = joblib.load("Bank_XGBoost_model.joblib")
 
 # Create input fields for Bank Marketing Prediction
 
