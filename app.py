@@ -80,4 +80,4 @@ if submit:
         st.success("The customer is likely to subscribe to a term deposit.")
     else:
         st.info("The customer is unlikely to subscribe to a term deposit.")
-    st.subheader(op)
+    
